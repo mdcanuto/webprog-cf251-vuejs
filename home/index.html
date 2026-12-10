@@ -14,6 +14,15 @@
 
 <div id="app">
   {{ message }}
+
+  <hr>
+  <h2>Food Images (v-for)</h2>
+  <div id="food-list">
+    <figure v-for="x in manyFoods">
+      <img v-bind:src="x.url">
+      <figcaption>{{ x.name }}</figcaption>
+    </figure>
+  </div>
 </div>
 
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
