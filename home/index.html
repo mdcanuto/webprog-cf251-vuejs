@@ -2,14 +2,9 @@
 <html>
 <head>
   <title>My first Vue page</title>
-  <style>
-    #app {
-      display: inline-block;
-      padding: 10px;
-      font-size: x-large;
-      background-color: lightgreen;
-    }
-  </style>
+  <link rel="stylesheet" href="css/style.css?version=0.1">
+  <link rel="stylesheet" href="css/css-grid.css?version=0.2">
+<link rel="stylesheet" href="css/flexbox.css?version=0.1">
 </head>
 <body>
 
@@ -18,5 +13,55 @@
 <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
 
 <div id="app">
-  CSS and JavaScript in their own Folder/Files
+  {{ message }}
 </div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="js/vue.js"></script>
+
+<h1>Personal Profile by Marcuz Canuto</h1>
+
+<div class="container">
+  <div>1
+
+    About Me<br>
+ ( Do not include birthdate / age / contact information)<br>
+
+  </div>
+  <div>2
+Education / Achievements<br>
+Cybersecurity and Forensics <br>
+       
+
+  </div>
+  <div>3
+
+    IT Experience<br>
+ 
+
+  </div>  
+  <div>4
+Hobbies & Interests<br>
+Games<br>
+Music<br>
+
+  </div>
+  <div>5
+
+Goals In Life / Dream<br>
+To finish my studies and be successfull<br>
+
+
+  </div>
+  <div>6  
+
+Picture Gallery<br>
+ <img src="https://i.pinimg.com/1200x/aa/3d/78/aa3d780ded4ec8a088ab8d62506d17c9.jpg" width="500" height="397">
+
+  </div>  
+  <div>7</div>
+  <div>8</div>  
+</div>
+
+</body>
+</html>
