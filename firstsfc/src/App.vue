@@ -1,8 +1,6 @@
 <template>
   <h1>Hello WEBPROG CF251 World!</h1>
-  <personal-profile/>
-  <food-item/>
-  <food-item2/>
+  <h3>Added this line using github.dev</h3>
 </template>
 
 <script></script>
