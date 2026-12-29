@@ -1,0 +1,6 @@
+{
+  "framework": "vite",
+  "installCommand": "cd firstsfc && npm install",
+  "buildCommand": "cd firstsfc && npm run build",
+  "outputDirectory": "firstsfc/dist"
+}
